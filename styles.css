@@ -1,0 +1,18 @@
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:#f5f7fb; color:#111; }
+.app-shell { max-width:1000px; margin:24px auto; background:white; border-radius:8px; box-shadow: 0 6px 18px rgba(12,23,52,0.08); overflow:hidden; display:flex; }
+.sidebar { width:280px; border-right:1px solid #eee; padding:16px; background:linear-gradient(180deg,#ffffff,#fbfdff); }
+.content { flex:1; padding:16px; min-height:600px; }
+.nav { display:flex; gap:8px; margin-bottom:12px; }
+.input { padding:8px; border:1px solid #e6e9ef; border-radius:6px; width:100%; }
+.chat-list-item { display:flex; gap:12px; align-items:center; padding:8px; border-radius:8px; cursor:pointer; }
+.chat-list-item:hover { background:#f1f6ff; }
+.avatar { width:44px; height:44px; border-radius:50%; background:#ddd; display:inline-block; }
+.chat-window { display:flex; flex-direction:column; height:520px; border-radius:8px; border:1px solid #eee; overflow:hidden; }
+.messages { flex:1; padding:12px; overflow:auto; background:#fbfdff; }
+.message { max-width:70%; padding:8px 12px; margin-bottom:10px; border-radius:12px; }
+.message.me { margin-left:auto; background:#dbeafe; }
+.message.them { background:#f3f4f6; }
+.chat-input { display:flex; gap:8px; padding:12px; border-top:1px solid #eee; }
+.btn { padding:8px 12px; border-radius:8px; background:#2563eb; color:white; border:none; cursor:pointer; }
+.small { font-size:13px; color:#666; }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
